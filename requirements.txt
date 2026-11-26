@@ -1,0 +1,8 @@
+torch
+torchvision
+segmentation-models-pytorch
+numpy
+scipy
+pillow
+matplotlib
+pyyaml
